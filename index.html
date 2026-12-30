@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Anita Godown — Room Rent Manager</title>
+  <title>Manjeet Godown — Room Rent Manager</title>
   <meta name="theme-color" content="#007AFF">
-  <meta name="description" content="Manage rooms, tenants, monthly rent, electricity bills, expenses, and UPI QR payments for Anita Godown.">
+  <meta name="description" content="Manage rooms, tenants, monthly rent, electricity bills, expenses, and UPI QR payments for Manjeet Godown.">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Anita Godown">
+  <meta name="apple-mobile-web-app-title" content="Manjeet Godown">
   <link rel="manifest" href="manifest.json?v=anita2">
   <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=anita2">
   <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png?v=anita2">
@@ -515,8 +515,8 @@
   <!-- OWNER PIN / TENANT LOGIN GATE -->
   <div id="pinGate" class="gate">
     <div id="pinCard" class="gate-card">
-      <img src="icons/logo-anita-godown.png?v=anita2" alt="Anita Godown" style="width:76px;height:76px;border-radius:18px;margin:0 auto 8px;display:block;box-shadow:0 8px 22px rgba(55,48,163,0.32);">
-      <h2 id="gateTitle" style="margin:0;font-size:18px;font-weight:900;">ANITA GODOWN</h2>
+      <img src="icons/logo-anita-godown.png?v=anita2" alt="Manjeet Godown" style="width:76px;height:76px;border-radius:18px;margin:0 auto 8px;display:block;box-shadow:0 8px 22px rgba(55,48,163,0.32);">
+      <h2 id="gateTitle" style="margin:0;font-size:18px;font-weight:900;">Manjeet GODOWN</h2>
       <div style="display:flex;gap:6px;margin:10px 0 8px;background:var(--card2);padding:4px;border-radius:14px;border:1px solid var(--line);">
         <button type="button" id="loginTabOwner" onclick="switchLoginRole('owner')" class="btn pri sm" style="flex:1;justify-content:center;border-radius:10px;"><i class="fa-solid fa-user-shield"></i> Owner</button>
         <button type="button" id="loginTabTenant" onclick="switchLoginRole('tenant')" class="btn sm" style="flex:1;justify-content:center;border-radius:10px;border:0;background:transparent;"><i class="fa-solid fa-door-open"></i> Tenant</button>
@@ -600,7 +600,7 @@
         <div style="display:flex;align-items:center;gap:10px;min-width:0;">
           <img src="icons/logo-anita-godown.png?v=anita2" alt="Logo" style="width:40px;height:40px;border-radius:11px;flex-shrink:0;">
           <div style="min-width:0;">
-            <div id="alTitle" style="font-size:16px;font-weight:900;line-height:1.15;">ANITA GODOWN — APP MENU</div>
+            <div id="alTitle" style="font-size:16px;font-weight:900;line-height:1.15;">Manjeet GODOWN — APP MENU</div>
             <div id="alSub" style="font-size:11px;font-weight:700;color:var(--mut);">Select software to open</div>
           </div>
         </div>
@@ -624,9 +624,9 @@
       <div id="alAlertStrip" class="hidden"></div>
       <div class="launcher-grid">
         <button type="button" onclick="openGodownApp()" class="app-tile">
-          <img src="icons/logo-anita-godown.png?v=anita2" alt="Anita Godown">
+          <img src="icons/logo-anita-godown.png?v=anita2" alt="Manjeet Godown">
           <div>
-            <div style="font-size:15px;font-weight:900;">Anita Godown</div>
+            <div style="font-size:15px;font-weight:900;">Manjeet Godown</div>
             <div id="alGodownMeta" style="font-size:11px;font-weight:700;color:var(--mut);margin-top:2px;">Rent &amp; Electricity Manager</div>
           </div>
         </button>
@@ -1087,9 +1087,9 @@
   <header>
     <div class="hdr-in">
       <div class="hdr-left">
-        <img src="icons/logo-anita-godown.png?v=anita2" alt="Anita Godown" style="width:40px;height:40px;border-radius:11px;flex-shrink:0;box-shadow:0 3px 10px rgba(0,122,255,0.28);">
+        <img src="icons/logo-anita-godown.png?v=anita2" alt="Manjeet Godown" style="width:40px;height:40px;border-radius:11px;flex-shrink:0;box-shadow:0 3px 10px rgba(0,122,255,0.28);">
         <div style="min-width:0;">
-          <h1 id="hdrBuilding" class="hdr-title">ANITA GODOWN — RENT MANAGER</h1>
+          <h1 id="hdrBuilding" class="hdr-title">Manjeet GODOWN — RENT MANAGER</h1>
           <div id="hdrStatus" class="hdr-sub">Connecting to Supabase...</div>
         </div>
       </div>
@@ -1316,7 +1316,7 @@
       <div class="card" style="max-width:740px;margin:0 auto;display:flex;flex-direction:column;gap:12px;">
         <h2 style="margin:0;font-size:16px;font-weight:900;">Building, UPI, Rate &amp; Security Settings</h2>
         <div class="g2">
-          <div><label class="fl" for="setBuilding">Building / Property Name <i>*</i></label><input id="setBuilding" class="fx font-bold uppercase" placeholder="ANITA GODOWN"></div>
+          <div><label class="fl" for="setBuilding">Building / Property Name <i>*</i></label><input id="setBuilding" class="fx font-bold uppercase" placeholder="Manjeet GODOWN"></div>
           <div><label class="fl" for="setOwner">Owner Name</label><input id="setOwner" class="fx uppercase" placeholder="Owner full name"></div>
           <div><label class="fl" for="setPhone">Owner Contact / WhatsApp</label><input id="setPhone" data-no-caps class="fx" placeholder="98XXXXXXXX"></div>
           <div><label class="fl" for="setUpi">Owner UPI ID (For Dynamic QR Code)</label><input id="setUpi" data-no-caps class="fx" placeholder="yourname@bank"></div>
@@ -2677,7 +2677,7 @@
     }
 
     const STATE = {
-      settings: { buildingName: 'ANITA GODOWN', ownerName: '', ownerPhone: '', address: '', upiId: '', elecRate: 8, dueDay: 5, lateFee: 0, ownerPin: '1986', waMode: 'app', waLocalUrl: 'http://127.0.0.1:3080', extra: {} },
+      settings: { buildingName: 'Manjeet GODOWN', ownerName: '', ownerPhone: '', address: '', upiId: '', elecRate: 8, dueDay: 5, lateFee: 0, ownerPin: '1986', waMode: 'app', waLocalUrl: 'http://127.0.0.1:3080', extra: {} },
       rooms: [],
       bills: [],
       expenses: [],
@@ -2886,7 +2886,7 @@
     }
     function paintLauncherStats() {
       const alTitle = $('alTitle');
-      if (alTitle) alTitle.textContent = (STATE.settings.buildingName || 'ANITA GODOWN') + ' — APP MENU';
+      if (alTitle) alTitle.textContent = (STATE.settings.buildingName || 'Manjeet GODOWN') + ' — APP MENU';
       const occ = STATE.rooms.filter(r => r.occupied).length;
       const alGm = $('alGodownMeta');
       if (alGm) alGm.textContent = `${occ}/${STATE.rooms.length} Rooms · Rent & Bijli`;
@@ -3106,7 +3106,7 @@
       const ym = STATE.tenantMonth || curYm();
       $('tpMonth').value = ym;
       $('tpHdrTitle').textContent = `ROOM ${r.roomNo} — ${r.tenantName || 'TENANT'}`;
-      $('tpHdrSub').textContent = `${STATE.settings.buildingName || 'ANITA GODOWN'} · Tenant Portal`;
+      $('tpHdrSub').textContent = `${STATE.settings.buildingName || 'Manjeet GODOWN'} · Tenant Portal`;
 
       const b = STATE.bills.find(x => x.roomId === r.id && x.billMonth === ym);
       const box = $('tpContent');
@@ -3219,7 +3219,7 @@
 
         if (sp.balTotal > 0 && STATE.settings.upiId) {
           const qrBox = $('tpQrBox');
-          const uri = `upi://pay?pa=${encodeURIComponent(STATE.settings.upiId)}&pn=${encodeURIComponent(STATE.settings.buildingName || 'ANITA GODOWN')}&am=${encodeURIComponent(sp.balTotal.toFixed(2))}&cu=INR&tn=${encodeURIComponent('Room ' + b.roomNo + ' ' + b.billMonth)}`;
+          const uri = `upi://pay?pa=${encodeURIComponent(STATE.settings.upiId)}&pn=${encodeURIComponent(STATE.settings.buildingName || 'Manjeet GODOWN')}&am=${encodeURIComponent(sp.balTotal.toFixed(2))}&cu=INR&tn=${encodeURIComponent('Room ' + b.roomNo + ' ' + b.billMonth)}`;
           if (window.SarvQR && await SarvQR.ready()) SarvQR.draw(qrBox, uri, 165);
         }
       } else {
@@ -3306,8 +3306,8 @@
       STATE.rooms = Array.isArray(d.rooms) ? d.rooms : [];
       STATE.bills = Array.isArray(d.bills) ? d.bills : [];
       STATE.expenses = Array.isArray(d.expenses) ? d.expenses : [];
-      $('gateTitle').textContent = STATE.settings.buildingName || 'ANITA GODOWN';
-      $('hdrBuilding').textContent = (STATE.settings.buildingName || 'ANITA GODOWN') + ' — RENT MANAGER';
+      $('gateTitle').textContent = STATE.settings.buildingName || 'Manjeet GODOWN';
+      $('hdrBuilding').textContent = (STATE.settings.buildingName || 'Manjeet GODOWN') + ' — RENT MANAGER';
     }
 
     async function loadAll(manual) {
@@ -4228,7 +4228,7 @@
       }
       const sp = billSplitBreakdown(b);
       const amt = (amountNum > 0 ? amountNum : (sp.balTotal > 0 ? sp.balTotal : sp.totalDue)).toFixed(2);
-      const uri = `upi://pay?pa=${encodeURIComponent(upi)}&pn=${encodeURIComponent(STATE.settings.buildingName || 'ANITA GODOWN')}&am=${encodeURIComponent(amt)}&cu=INR&tn=${encodeURIComponent('Room ' + b.roomNo + ' ' + b.billMonth)}`;
+      const uri = `upi://pay?pa=${encodeURIComponent(upi)}&pn=${encodeURIComponent(STATE.settings.buildingName || 'Manjeet GODOWN')}&am=${encodeURIComponent(amt)}&cu=INR&tn=${encodeURIComponent('Room ' + b.roomNo + ' ' + b.billMonth)}`;
       $('cmQrMeta').textContent = `${upi} · ${money(amt)}`;
       if (window.SarvQR && await SarvQR.ready()) {
         SarvQR.draw(qrBox, uri, 165);
@@ -4374,7 +4374,7 @@
       doc.rect(14, 10, 182, 22, 'F');
       doc.setTextColor(255, 255, 255);
       doc.setFontSize(15); doc.setFont('helvetica', 'bold');
-      doc.text((s.buildingName || 'ANITA GODOWN') + ' — BILL RECEIPT', 18, 19);
+      doc.text((s.buildingName || 'Manjeet GODOWN') + ' — BILL RECEIPT', 18, 19);
       doc.setFontSize(8.5); doc.setFont('helvetica', 'normal');
       const addrLine = [s.address || '', s.ownerName ? 'Owner: ' + s.ownerName : '', s.ownerPhone ? 'Ph: ' + s.ownerPhone : ''].filter(Boolean).join('  |  ');
       doc.text(addrLine || 'Room Rent & Electricity Bill Statement', 18, 26);
@@ -4529,7 +4529,7 @@
       if (s.upiId) doc.text(`UPI ID for Payment: ${s.upiId}`, 14, curY);
       doc.text(`Receiver / Owner Signature`, 154, curY);
       doc.setFontSize(7.5); doc.setTextColor(148, 163, 184);
-      doc.text(`Generated by ${s.buildingName || 'ANITA GODOWN'} Rent Manager on ${dmy(localToday())}`, 14, Math.min(287, curY + 8));
+      doc.text(`Generated by ${s.buildingName || 'Manjeet GODOWN'} Rent Manager on ${dmy(localToday())}`, 14, Math.min(287, curY + 8));
 
       doc.save(`${(s.buildingName||'RENT').replace(/\s+/g,'_')}_Room_${b.roomNo}_${b.billMonth}.pdf`);
     }
@@ -4540,7 +4540,7 @@
       const prd = billPeriodInfo(b);
       const bal = sp.balTotal;
       const extras = num(b.waterCharge) + num(b.maintCharge) + num(b.wifiCharge) + num(b.otherCharge) + num(b.lateFee);
-      const headReminder = bal > 0 ? buildPaymentReminderMsg(`Room ${b.roomNo} - ${b.tenantName || '-'}`, bal, STATE.settings.upiId || OWNER_UPI_DEFAULT) : `${_timeGreeting()}\n*${STATE.settings.buildingName || 'ANITA GODOWN'} — PAYMENT RECEIPT*\nRoom: *${b.roomNo}* | Tenant: *${b.tenantName || '-'}*\nBill Month: *${b.billMonth}*`;
+      const headReminder = bal > 0 ? buildPaymentReminderMsg(`Room ${b.roomNo} - ${b.tenantName || '-'}`, bal, STATE.settings.upiId || OWNER_UPI_DEFAULT) : `${_timeGreeting()}\n*${STATE.settings.buildingName || 'Manjeet GODOWN'} — PAYMENT RECEIPT*\nRoom: *${b.roomNo}* | Tenant: *${b.tenantName || '-'}*\nBill Month: *${b.billMonth}*`;
       const lines = [
         headReminder,
         ``,
@@ -5033,7 +5033,7 @@
         : `${dLeft} days remaining`;
       const lines = [
         `*⚡ UHBVN MAIN METER BILL REMINDER*`,
-        `Building: *${STATE.settings.buildingName || 'ANITA GODOWN'}*`,
+        `Building: *${STATE.settings.buildingName || 'Manjeet GODOWN'}*`,
         b.accountNo ? `Account No: *${b.accountNo}*` : null,
         `Period: ${dmy(b.oldDate)} to ${dmy(b.newDate)}`,
         `Reading: ${num(b.oldRead)} → ${num(b.newRead)} (*${num(b.units)} units*)`,
@@ -5108,7 +5108,7 @@
     /* ── SETTINGS & HELPERS ────────────────────────────────────────────── */
     function loadSettingsForm() {
       const s = STATE.settings;
-      $('setBuilding').value = s.buildingName || 'ANITA GODOWN';
+      $('setBuilding').value = s.buildingName || 'Manjeet GODOWN';
       $('setOwner').value = s.ownerName || '';
       $('setPhone').value = s.ownerPhone || '';
       $('setUpi').value = s.upiId || '';
@@ -5168,7 +5168,7 @@
       const pin = $('setPin').value.replace(/\D/g, '');
       if (pin.length !== 4) { toast('Owner PIN must be 4 digits', true); return; }
       const next = {
-        buildingName: $('setBuilding').value.trim().toUpperCase() || 'ANITA GODOWN',
+        buildingName: $('setBuilding').value.trim().toUpperCase() || 'Manjeet GODOWN',
         ownerName: $('setOwner').value.trim().toUpperCase(),
         ownerPhone: $('setPhone').value.trim(),
         upiId: $('setUpi').value.trim(),
