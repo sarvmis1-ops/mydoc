@@ -1,4 +1,4 @@
-# Anita Godown — Room Rent Manager (Standalone)
+# Manjeet — Room Rent Manager (Standalone)
 
 Yeh **100% separate software package** hai — apne **alag Supabase project** aur **alag GitHub repository** ke liye ready.
 
